@@ -4,5 +4,5 @@ Ideas list:
 * Events planning/management tools and tips
 * Building a 'doorway' into the wider local movement, help the right people find it without necessarily becoming high profile
 
-Potential resources:
-* 
+Potential to draw from:
+* https://infosec.exchange/@tinker/113589807117870451
