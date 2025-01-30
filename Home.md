@@ -9,3 +9,4 @@ Ideas list:
 Potential sources to draw from:
 * https://infosec.exchange/@tinker/113589807117870451
 * https://commonslibrary.org/organizing-people-power-change/
+* https://neighborhoodanarchists.org/organizing-guide
