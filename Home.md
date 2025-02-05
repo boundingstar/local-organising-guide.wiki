@@ -5,6 +5,10 @@ Ideas list:
 * Building a 'doorway' into the wider local movement, help the right people find it without necessarily becoming high profile
 * Meeting/event/action accessibility and infectious disease safety
 * get connected with others in my area who are interested in practical self defense and de arrest tactics, without signaling to the feds about it
+* Setting up public outreach systems eg managing social media accounts, publishing community made media
+* Digital tools for basic group operations, communications, doc management, task management
+* Security culture basic foundation, digital security tools and opsec practices
+* Template governance information (outline codes of conduct etc) bidirectional link to common.guide
 
 Potential sources to draw from:
 * https://infosec.exchange/@tinker/113589807117870451
