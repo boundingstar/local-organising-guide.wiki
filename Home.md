@@ -20,3 +20,4 @@ Potential sources to draw from:
 * https://actionaid.org.au/wp-content/uploads/2019/07/BUILDING_A_GROUP_TOOLKIT.pdf
 * https://iandennismiller.github.io/solarpunk/practice/
 * https://theanarchistlibrary.org/library/zabalaza-an-anarchist-organising-manual
+* https://docs.google.com/document/d/1r5EJGcW54ncRrlQfPQbqFbE4maIUcUA3qYAJbkLG4Vg/edit?tab=t.0
