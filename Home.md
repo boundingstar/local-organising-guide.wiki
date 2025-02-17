@@ -19,3 +19,4 @@ Potential sources to draw from:
 * https://www.australianprogress.org.au/resources/community-organising
 * https://actionaid.org.au/wp-content/uploads/2019/07/BUILDING_A_GROUP_TOOLKIT.pdf
 * https://iandennismiller.github.io/solarpunk/practice/
+* https://theanarchistlibrary.org/library/zabalaza-an-anarchist-organising-manual
