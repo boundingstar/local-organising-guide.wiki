@@ -9,6 +9,7 @@ Ideas list:
 * Digital tools for basic group operations, communications, doc management, task management
 * Security culture basic foundation, digital security tools and opsec practices
 * Template governance information (outline codes of conduct etc) bidirectional link to common.guide
+* Archiving culture/basic principles to preserve history from the beginning (even for initiatives with slim chance of getting off the ground, it's useful for other people to learn from what worked/didn't)
 
 Potential sources to draw from:
 * https://infosec.exchange/@tinker/113589807117870451
