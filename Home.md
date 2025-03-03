@@ -11,9 +11,9 @@ Ideas list:
 * Template governance information (outline codes of conduct etc) bidirectional link to common.guide
 * Archiving culture/basic principles to preserve history from the beginning (even for initiatives with slim chance of getting off the ground, it's useful for other people to learn from what worked/didn't)
 * Sections: 
-> 1. Concept to first meet/project kick-off (core essentials guide)
-> 2. Kick-off to self-sustaining initiative (basic group-running resources) 
-> 3. Specific topic modules (anything more involved than the above two sections hidden by default to not overwhelm beginners)
+> 1. Concept to first meet/project kick-off (core essentials guide) - 1 page step-by-step
+> 2. Kick-off to self-sustaining initiative (basic group-running resources) - a page per topic, 5-10 max
+> 3. Specific topic modules (anything more involved than the above two sections hidden by default to not overwhelm beginners) - Searchable categorised list people can pick and choose what topics to add to their handbook
 
 Potential sources to draw from:
 * https://beautifultrouble.org/
