@@ -16,6 +16,7 @@ Ideas list:
 > 3. Specific topic modules (anything more involved than the above two sections hidden by default to not overwhelm beginners)
 
 Potential sources to draw from:
+* https://beautifultrouble.org/
 * https://infosec.exchange/@tinker/113589807117870451
 * https://activisthandbook.org/introduction
 * https://commonslibrary.org/organizing-people-power-change/
