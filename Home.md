@@ -27,3 +27,4 @@ Potential sources to draw from:
 * https://iandennismiller.github.io/solarpunk/practice/
 * https://theanarchistlibrary.org/library/zabalaza-an-anarchist-organising-manual
 * https://docs.google.com/document/d/1r5EJGcW54ncRrlQfPQbqFbE4maIUcUA3qYAJbkLG4Vg/edit?tab=t.0
+* https://linktr.ee/advoalongside
