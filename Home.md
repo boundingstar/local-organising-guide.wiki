@@ -16,6 +16,7 @@ Ideas list:
 > 3. Specific topic modules (anything more involved than the above two sections hidden by default to not overwhelm beginners) - Searchable categorised list people can pick and choose what topics to add to their handbook
 
 Potential sources to draw from:
+* [SAGE ‘Sourdough’ Starter Kit](https://docs.google.com/document/d/1r5EJGcW54ncRrlQfPQbqFbE4maIUcUA3qYAJbkLG4Vg/edit?tab=t.0)
 * https://beautifultrouble.org/
 * https://infosec.exchange/@tinker/113589807117870451
 * https://activisthandbook.org/introduction
