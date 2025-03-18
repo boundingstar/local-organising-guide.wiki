@@ -29,3 +29,4 @@ Potential sources to draw from:
 * https://theanarchistlibrary.org/library/zabalaza-an-anarchist-organising-manual
 * https://docs.google.com/document/d/1r5EJGcW54ncRrlQfPQbqFbE4maIUcUA3qYAJbkLG4Vg/edit?tab=t.0
 * https://linktr.ee/advoalongside
+* [ Building a Community Privacy Plan](https://www.eff.org/deeplinks/2025/02/building-community-privacy-plan)
