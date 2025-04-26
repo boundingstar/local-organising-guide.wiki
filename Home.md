@@ -35,3 +35,4 @@ Potential sources to draw from:
 * https://wiki.sunbeam.city/doku.php?id=cooperative_building
 * [FutureLab - Community Cultivation](https://wiki.futurelab.social/Community/Cultivation)
 * [How to form an affinity group](https://theanarchistlibrary.org/library/crimethinc-how-to-form-an-affinity-group)
+* [https://marginalia-search.com/search?query=local+mutual+aid+handbook&profile=corpo](Marginalia search: local+mutual+aid+handbook)
