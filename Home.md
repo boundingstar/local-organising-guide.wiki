@@ -34,3 +34,4 @@ Potential sources to draw from:
 * [ Building a Community Privacy Plan](https://www.eff.org/deeplinks/2025/02/building-community-privacy-plan)
 * https://wiki.sunbeam.city/doku.php?id=cooperative_building
 * [FutureLab - Community Cultivation](https://wiki.futurelab.social/Community/Cultivation)
+* [How to form an affinity group](https://theanarchistlibrary.org/library/crimethinc-how-to-form-an-affinity-group)
