@@ -22,6 +22,7 @@ Potential sources to draw from:
 * https://activisthandbook.org/introduction
 * https://commonslibrary.org/organizing-people-power-change/
 * https://neighborhoodanarchists.org/organizing-guide
+* [How to start a successful group examples](https://neighborhoodanarchists.org/group-examples/)
 * https://fecca.org.au/wp-content/uploads/2016/06/startingandrunningyourcommunityorganisation_aguide.pdf
 * https://www.australianprogress.org.au/resources/community-organising
 * https://actionaid.org.au/wp-content/uploads/2019/07/BUILDING_A_GROUP_TOOLKIT.pdf
