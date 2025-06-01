@@ -1,7 +1,7 @@
 Structure:
-> 1. Concept to first meet/project kick-off (core essentials guide) - 1 page step-by-step
-> 2. Kick-off to self-sustaining initiative (basic group-running resources) - a page per topic, 5-10 max
-> 3. Specific topic modules (anything more involved than the above two sections hidden by default to not overwhelm beginners) - Searchable categorised list people can pick and choose what topics to add to their handbook
+1. Concept to first meet/project kick-off (core essentials guide) - 1 page step-by-step
+2. Kick-off to self-sustaining initiative (basic group-running resources) - a page per topic, 5-10 max
+3. Specific topic modules (anything more involved than the above two sections hidden by default to not overwhelm beginners) - Searchable categorised list people can pick and choose what topics to add to their handbook
 
 Ideas list: 
 
