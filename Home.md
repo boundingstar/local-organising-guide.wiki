@@ -27,6 +27,27 @@ Potential sources to draw from:
 * https://neighborhoodanarchists.org/organizing-guide
   * Distribute work as evenly as you can – Don’t let a few people do everything. Empower others to contribute as much as possible!
   * Try to distribute entire roles/realms not just individual tasks. Gives people some autonomy and ability to make decisions.
+  * Reach out individually. Digital or in person check-ins are always helpful. Short or long, people appreciate feeling missed and being kept in the loop.
+* https://neighborhoodanarchists.org/how-to-start-a-successful-group
+  * Step 1 – Write a Vision
+  * Step 2 – Invite people to start a group with you
+  * Step 3 – Organize a first meeting
+    * 5-10 people
+    * purpose of this meeting is to see who is excited to do the work of developing the group
+    * everyone introduce themselves and share why they’re interested
+    * Visioning brainstorm
+    * Hopefully 3-8 people agree to work on creating the group.
+    * Plan next steps for the next meetings.
+    * Example First Agenda
+  * Step 4 – Develop group structure
+    * Start meeting regularly (ideally weekly) with the co-founders
+    * Plan for writing mission, principles, structure etc.
+      * How to make a fork of common.guide for the group (with existing generic docs)
+    * You want everything to stem from the mission and principles
+    * Members get to know each other
+  * Step 5 – Public Kickoff
+    * 20-30 people
+    * Think about the goals of the kickoff. What do you want attendees to come away with? 
 * [How to start a successful group examples](https://neighborhoodanarchists.org/group-examples/)
 * https://fecca.org.au/wp-content/uploads/2016/06/startingandrunningyourcommunityorganisation_aguide.pdf
 * https://www.australianprogress.org.au/resources/community-organising
