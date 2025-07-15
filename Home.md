@@ -25,6 +25,8 @@ Potential sources to draw from:
 * https://activisthandbook.org/introduction
 * https://commonslibrary.org/organizing-people-power-change/
 * https://neighborhoodanarchists.org/organizing-guide
+  * Distribute work as evenly as you can – Don’t let a few people do everything. Empower others to contribute as much as possible!
+  * Try to distribute entire roles/realms not just individual tasks. Gives people some autonomy and ability to make decisions.
 * [How to start a successful group examples](https://neighborhoodanarchists.org/group-examples/)
 * https://fecca.org.au/wp-content/uploads/2016/06/startingandrunningyourcommunityorganisation_aguide.pdf
 * https://www.australianprogress.org.au/resources/community-organising
